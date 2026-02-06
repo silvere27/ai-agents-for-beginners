@@ -17,3 +17,4 @@ python-dotenv~=1.0.1
 semantic-kernel>=1.27.2
 semantic-kernel[azure]>=1.27.2
 semantic-kernel[mcp]>=1.27.2
+zipp>=3.19.1 # not directly required, pinned by Snyk to avoid a vulnerability
